@@ -1,4 +1,4 @@
-BurnRagdoll XPBD bilingual static guide — 0.9.4.51
+BurnRagdoll bilingual static guide — 0.9.4.51
 
 LOCAL: Open index.html for English or zh.html for Chinese. Both work without a server, Node, Python or network access. The Chinese Word handbook is a separate download. The legacy 开始阅读.html entry remains for links inside that Word file.
 
