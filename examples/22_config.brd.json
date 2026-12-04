@@ -1,0 +1,2437 @@
+{
+  "format": "BurnRagdoll Configuration",
+  "schema": 1,
+  "source_file": "Tutorial_Configuration",
+  "unit_scale": 1.0,
+  "fps": 30.0,
+  "frame_range": [
+    0,
+    70
+  ],
+  "armatures": {
+    "Tutorial_Armature": {
+      "matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  },
+  "objects": [
+    {
+      "name": "BRD_SOLVER",
+      "kind": "solver",
+      "type": "EMPTY",
+      "matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rotation_mode": "XYZ",
+      "groups": {
+        "brd_solver": {
+          "properties": {
+            "fast_preview": true,
+            "enabled": true,
+            "cache_enabled": true,
+            "substeps": 4,
+            "iterations": 4,
+            "sleep_enabled": true,
+            "sleep_speed": 0.05000000074505806,
+            "sleep_angular_speed": 0.10000000149011612,
+            "sleep_frames": 8,
+            "mirror_edit": false,
+            "show_limit_visuals": true,
+            "simulation_speed": 1.0,
+            "gravity": [
+              0.0,
+              0.0,
+              -9.8100004196167
+            ],
+            "wind": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "wind_origin": null,
+            "wind_noise": 0.0,
+            "wind_noise_speed": 0.20000000298023224,
+            "wind_noise_seed": 1,
+            "simulation_offset": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "self_collide": true,
+            "armature": {
+              "$brd_ref": "Tutorial_Armature"
+            },
+            "source_mode": "BODY_DYNAMIC",
+            "exclude_bone_collection": "__NONE__",
+            "include_non_deform": false,
+            "replace_existing": true,
+            "pin_roots": false,
+            "copy_root_location": true,
+            "show_names": false,
+            "solver_quality": "CUSTOM",
+            "radius_scale": 0.09000000357627869,
+            "min_radius": 0.019999999552965164,
+            "max_radius": 10.0,
+            "length_scale": 0.8600000143051147,
+            "capsule_segments": 12,
+            "capsule_cap_rings": 6,
+            "mass": 1.0,
+            "friction": 0.6000000238418579,
+            "thickness": 0.019999999552965164,
+            "restitution": 0.05000000074505806,
+            "linear_damping": 0.25,
+            "angular_damping": 0.44999998807907104,
+            "angular_limit": 75.0,
+            "dynamic_angular_limit": 24.0,
+            "follow_influence": 0.0,
+            "full_length_capsules": true,
+            "root_location_influence": 1.0,
+            "collection_name": "BurnRagdoll"
+          },
+          "private": {},
+          "unstored": []
+        }
+      },
+      "animation": null,
+      "display": {
+        "empty_display_type": "CIRCLE",
+        "empty_display_size": 0.5,
+        "show_in_front": true
+      },
+      "solver": null,
+      "bone": null,
+      "armature": "Tutorial_Armature",
+      "source": null,
+      "ids": {
+        "brd_collection": "BurnRagdoll",
+        "brd_start_frame": 0
+      }
+    },
+    {
+      "name": "BRD_Ground",
+      "kind": "env",
+      "type": "MESH",
+      "matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rotation_mode": "XYZ",
+      "groups": {},
+      "animation": null,
+      "display": {
+        "empty_display_type": "PLAIN_AXES",
+        "empty_display_size": 1.0,
+        "show_in_front": false
+      },
+      "solver": "BRD_SOLVER",
+      "bone": null,
+      "armature": null,
+      "source": null,
+      "ids": {
+        "brd_ground": true
+      },
+      "mesh": {
+        "vertices": [
+          [
+            -20.0,
+            -20.0,
+            0.0
+          ],
+          [
+            20.0,
+            -20.0,
+            0.0
+          ],
+          [
+            -20.0,
+            20.0,
+            0.0
+          ],
+          [
+            20.0,
+            20.0,
+            0.0
+          ]
+        ],
+        "faces": [
+          [
+            0,
+            1,
+            3,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "name": "BRD_MARKER|pelvis",
+      "kind": "marker",
+      "type": "MESH",
+      "matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          7.549789415861596e-08,
+          -0.9999999403953552,
+          0.0
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          7.549789415861596e-08,
+          1.149999976158142
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rotation_mode": "XYZ",
+      "groups": {
+        "brd_marker": {
+          "properties": {
+            "enabled": true,
+            "pose_follow": 0.0,
+            "joint_stiffness": 0.0,
+            "joint_damping": 1.0,
+            "group": null,
+            "use_group_pose": true,
+            "shape_type": "CAPSULE",
+            "shape_length": 0.20000000298023224,
+            "shape_radius": 0.054999999701976776,
+            "shape_radius_end": 0.032625000923871994,
+            "shape_extents": [
+              0.06525002419948578,
+              0.315250039100647,
+              0.06525000184774399
+            ],
+            "shape_offset": [
+              0.0,
+              0.125,
+              0.0
+            ],
+            "shape_rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "smooth_angle": 1.0471975803375244,
+            "input_mesh": null,
+            "mesh_detail": "CONVEX",
+            "mesh_face_limit": 256,
+            "collide": true,
+            "overlap_group": 0,
+            "show_collision": true,
+            "collide_with_parent": false,
+            "friction": 0.699999988079071,
+            "thickness": 0.004000000189989805,
+            "restitution": 0.0,
+            "linear_damping": 0.25,
+            "angular_damping": 0.44999998807907104,
+            "wind_influence": 1.0,
+            "pose_space": "WORLD",
+            "pose_stiffness": 0.0,
+            "pose_damping": 1.0,
+            "chain_control": false,
+            "chain_self_collide": false,
+            "chain_stiffness_scale": 1.0,
+            "chain_damping_scale": 1.0,
+            "show_material": true,
+            "show_shape": false,
+            "show_limits": false,
+            "show_advanced": false,
+            "lock_x": false,
+            "lock_y": false,
+            "lock_z": false,
+            "limit_x_saved": [
+              -45.0,
+              45.0
+            ],
+            "limit_y_saved": [
+              -45.0,
+              45.0
+            ],
+            "limit_z_saved": [
+              -45.0,
+              45.0
+            ],
+            "input_type": "ANIMATED",
+            "limit_frame": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "limit_draw_scale": 1.0,
+            "use_solver_mass": true,
+            "follow_source_scale": false,
+            "scale_mass": false,
+            "mass": 1.0,
+            "use_solver_limits": true,
+            "limit_x": 45.0,
+            "limit_x_min": -45.0,
+            "limit_y": 45.0,
+            "limit_y_min": -45.0,
+            "limit_z": 45.0,
+            "limit_z_min": -45.0,
+            "use_solver_size": true,
+            "use_solver_start": true,
+            "start_frame": 0,
+            "radius_scale": 1.0,
+            "length_scale": 1.0
+          },
+          "private": {
+            "_schema": 6,
+            "_local_pose_stiffness": true
+          },
+          "unstored": []
+        },
+        "brd_retarget": {
+          "properties": {
+            "record_enabled": true,
+            "mode": "SOURCE",
+            "target": null,
+            "bone": "",
+            "maintain_offset": true,
+            "translation": true,
+            "rotation": true,
+            "offset": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "bound": false,
+            "expanded": false
+          },
+          "private": {},
+          "unstored": [
+            "translation"
+          ]
+        }
+      },
+      "animation": null,
+      "display": {
+        "empty_display_type": "PLAIN_AXES",
+        "empty_display_size": 1.0,
+        "show_in_front": false
+      },
+      "solver": "BRD_SOLVER",
+      "bone": "pelvis",
+      "armature": "Tutorial_Armature",
+      "source": null,
+      "ids": {
+        "brd_shape": "CONVEX_HULL",
+        "brd_length": 0.25,
+        "brd_radius": 0.054999999701976776,
+        "brd_bone": "pelvis",
+        "brd_scale_reference": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "brd_radius_end": 0.032625000923871994,
+        "brd_parent_bone": "",
+        "brd_assign_order": 0
+      }
+    },
+    {
+      "name": "BRD_MARKER|spine",
+      "kind": "marker",
+      "type": "MESH",
+      "matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          7.549789415861596e-08,
+          -0.9999999403953552,
+          0.0
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          7.549789415861596e-08,
+          1.399999976158142
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rotation_mode": "XYZ",
+      "groups": {
+        "brd_marker": {
+          "properties": {
+            "enabled": true,
+            "pose_follow": 0.0,
+            "joint_stiffness": 0.0,
+            "joint_damping": 1.0,
+            "group": null,
+            "use_group_pose": true,
+            "shape_type": "CAPSULE",
+            "shape_length": 0.3199999928474426,
+            "shape_radius": 0.054999999701976776,
+            "shape_radius_end": 0.05220000073313713,
+            "shape_extents": [
+              0.10440003126859665,
+              0.5043999552726746,
+              0.10440000146627426
+            ],
+            "shape_offset": [
+              0.0,
+              0.19999998807907104,
+              0.0
+            ],
+            "shape_rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "smooth_angle": 1.0471975803375244,
+            "input_mesh": null,
+            "mesh_detail": "CONVEX",
+            "mesh_face_limit": 256,
+            "collide": true,
+            "overlap_group": 0,
+            "show_collision": true,
+            "collide_with_parent": false,
+            "friction": 0.699999988079071,
+            "thickness": 0.004000000189989805,
+            "restitution": 0.0,
+            "linear_damping": 0.25,
+            "angular_damping": 0.44999998807907104,
+            "wind_influence": 1.0,
+            "pose_space": "WORLD",
+            "pose_stiffness": 0.0,
+            "pose_damping": 1.0,
+            "chain_control": false,
+            "chain_self_collide": false,
+            "chain_stiffness_scale": 1.0,
+            "chain_damping_scale": 1.0,
+            "show_material": true,
+            "show_shape": false,
+            "show_limits": false,
+            "show_advanced": false,
+            "lock_x": false,
+            "lock_y": false,
+            "lock_z": false,
+            "limit_x_saved": [
+              -45.0,
+              45.0
+            ],
+            "limit_y_saved": [
+              -45.0,
+              45.0
+            ],
+            "limit_z_saved": [
+              -45.0,
+              45.0
+            ],
+            "input_type": "ANIMATED",
+            "limit_frame": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "limit_draw_scale": 1.0,
+            "use_solver_mass": true,
+            "follow_source_scale": false,
+            "scale_mass": false,
+            "mass": 1.0,
+            "use_solver_limits": true,
+            "limit_x": 45.0,
+            "limit_x_min": -45.0,
+            "limit_y": 45.0,
+            "limit_y_min": -45.0,
+            "limit_z": 45.0,
+            "limit_z_min": -45.0,
+            "use_solver_size": true,
+            "use_solver_start": true,
+            "start_frame": 0,
+            "radius_scale": 1.0,
+            "length_scale": 1.0
+          },
+          "private": {
+            "_schema": 6,
+            "_local_pose_stiffness": true
+          },
+          "unstored": []
+        },
+        "brd_retarget": {
+          "properties": {
+            "record_enabled": true,
+            "mode": "SOURCE",
+            "target": null,
+            "bone": "",
+            "maintain_offset": true,
+            "translation": false,
+            "rotation": true,
+            "offset": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "bound": false,
+            "expanded": false
+          },
+          "private": {},
+          "unstored": [
+            "translation"
+          ]
+        }
+      },
+      "animation": null,
+      "display": {
+        "empty_display_type": "PLAIN_AXES",
+        "empty_display_size": 1.0,
+        "show_in_front": false
+      },
+      "solver": "BRD_SOLVER",
+      "bone": "spine",
+      "armature": "Tutorial_Armature",
+      "source": null,
+      "ids": {
+        "brd_shape": "CONVEX_HULL",
+        "brd_length": 0.3999999769031995,
+        "brd_radius": 0.054999999701976776,
+        "brd_bone": "spine",
+        "brd_scale_reference": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "brd_radius_end": 0.05220000073313713,
+        "brd_parent_bone": "pelvis",
+        "brd_assign_order": 1,
+        "brd_parent_anchor": [
+          0.0,
+          0.2499999850988388,
+          0.0
+        ],
+        "brd_rest_relative": [
+          0.9999999403953552,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "BRD_MARKER|head",
+      "kind": "marker",
+      "type": "MESH",
+      "matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          7.549789415861596e-08,
+          -0.9999999403953552,
+          0.0
+        ],
+        [
+          0.0,
+          0.9999999403953552,
+          7.549789415861596e-08,
+          1.7999999523162842
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rotation_mode": "XYZ",
+      "groups": {
+        "brd_marker": {
+          "properties": {
+            "enabled": true,
+            "pose_follow": 0.0,
+            "joint_stiffness": 0.0,
+            "joint_damping": 1.0,
+            "group": null,
+            "use_group_pose": true,
+            "shape_type": "CAPSULE",
+            "shape_length": 0.23999996483325958,
+            "shape_radius": 0.054999999701976776,
+            "shape_radius_end": 0.04724999517202377,
+            "shape_extents": [
+              0.09450001269578934,
+              0.3944999575614929,
+              0.09449999034404755
+            ],
+            "shape_offset": [
+              0.0,
+              0.1499999761581421,
+              0.0
+            ],
+            "shape_rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "smooth_angle": 1.0471975803375244,
+            "input_mesh": null,
+            "mesh_detail": "CONVEX",
+            "mesh_face_limit": 256,
+            "collide": true,
+            "overlap_group": 0,
+            "show_collision": true,
+            "collide_with_parent": false,
+            "friction": 0.699999988079071,
+            "thickness": 0.004000000189989805,
+            "restitution": 0.0,
+            "linear_damping": 0.25,
+            "angular_damping": 0.44999998807907104,
+            "wind_influence": 1.0,
+            "pose_space": "WORLD",
+            "pose_stiffness": 0.0,
+            "pose_damping": 1.0,
+            "chain_control": false,
+            "chain_self_collide": false,
+            "chain_stiffness_scale": 1.0,
+            "chain_damping_scale": 1.0,
+            "show_material": true,
+            "show_shape": false,
+            "show_limits": false,
+            "show_advanced": false,
+            "lock_x": false,
+            "lock_y": false,
+            "lock_z": false,
+            "limit_x_saved": [
+              -45.0,
+              45.0
+            ],
+            "limit_y_saved": [
+              -45.0,
+              45.0
+            ],
+            "limit_z_saved": [
+              -45.0,
+              45.0
+            ],
+            "input_type": "ANIMATED",
+            "limit_frame": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "limit_draw_scale": 1.0,
+            "use_solver_mass": true,
+            "follow_source_scale": false,
+            "scale_mass": false,
+            "mass": 1.0,
+            "use_solver_limits": true,
+            "limit_x": 45.0,
+            "limit_x_min": -45.0,
+            "limit_y": 45.0,
+            "limit_y_min": -45.0,
+            "limit_z": 45.0,
+            "limit_z_min": -45.0,
+            "use_solver_size": true,
+            "use_solver_start": true,
+            "start_frame": 0,
+            "radius_scale": 1.0,
+            "length_scale": 1.0
+          },
+          "private": {
+            "_schema": 6,
+            "_local_pose_stiffness": true
+          },
+          "unstored": []
+        },
+        "brd_retarget": {
+          "properties": {
+            "record_enabled": true,
+            "mode": "SOURCE",
+            "target": null,
+            "bone": "",
+            "maintain_offset": true,
+            "translation": false,
+            "rotation": true,
+            "offset": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "bound": false,
+            "expanded": false
+          },
+          "private": {},
+          "unstored": [
+            "translation"
+          ]
+        }
+      },
+      "animation": null,
+      "display": {
+        "empty_display_type": "PLAIN_AXES",
+        "empty_display_size": 1.0,
+        "show_in_front": false
+      },
+      "solver": "BRD_SOLVER",
+      "bone": "head",
+      "armature": "Tutorial_Armature",
+      "source": null,
+      "ids": {
+        "brd_shape": "CONVEX_HULL",
+        "brd_length": 0.299999956289924,
+        "brd_radius": 0.054999999701976776,
+        "brd_bone": "head",
+        "brd_scale_reference": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "brd_radius_end": 0.04724999517202377,
+        "brd_parent_bone": "spine",
+        "brd_assign_order": 2,
+        "brd_parent_anchor": [
+          0.0,
+          0.3999999761581421,
+          0.0
+        ],
+        "brd_rest_relative": [
+          0.9999999403953552,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "BRD_MARKER|upper_arm.L",
+      "kind": "marker",
+      "type": "MESH",
+      "matrix": [
+        [
+          7.549789415861596e-08,
+          0.9999999403953552,
+          -3.3001182895339015e-15,
+          0.12999999523162842
+        ],
+        [
+          -0.9999999403953552,
+          7.549789415861596e-08,
+          4.371139183945161e-08,
+          0.0
+        ],
+        [
+          4.371138828673793e-08,
+          0.0,
+          1.0,
+          1.7000000476837158
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rotation_mode": "XYZ",
+      "groups": {
+        "brd_marker": {
+          "properties": {
+            "enabled": true,
+            "pose_follow": 0.0,
+            "joint_stiffness": 0.0,
+            "joint_damping": 1.0,
+            "group": null,
+            "use_group_pose": true,
+            "shape_type": "CAPSULE",
+            "shape_length": 0.31199997663497925,
+            "shape_radius": 0.054999999701976776,
+            "shape_radius_end": 0.035099998116493225,
+            "shape_extents": [
+              0.07020002603530884,
+              0.4601999521255493,
+              0.07019999623298645
+            ],
+            "shape_offset": [
+              0.0,
+              0.19499999284744263,
+              0.0
+            ],
+            "shape_rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "smooth_angle": 1.0471975803375244,
+            "input_mesh": null,
+            "mesh_detail": "CONVEX",
+            "mesh_face_limit": 256,
+            "collide": true,
+            "overlap_group": 0,
+            "show_collision": true,
+            "collide_with_parent": false,
+            "friction": 0.699999988079071,
+            "thickness": 0.004000000189989805,
+            "restitution": 0.0,
+            "linear_damping": 0.25,
+            "angular_damping": 0.44999998807907104,
+            "wind_influence": 1.0,
+            "pose_space": "WORLD",
+            "pose_stiffness": 0.0,
+            "pose_damping": 1.0,
+            "chain_control": false,
+            "chain_self_collide": false,
+            "chain_stiffness_scale": 1.0,
+            "chain_damping_scale": 1.0,
+            "show_material": true,
+            "show_shape": false,
+            "show_limits": false,
+            "show_advanced": false,
+            "lock_x": false,
+            "lock_y": false,
+            "lock_z": false,
+            "limit_x_saved": [
+              -45.0,
+              45.0
+            ],
+            "limit_y_saved": [
+              -45.0,
+              45.0
+            ],
+            "limit_z_saved": [
+              -45.0,
+              45.0
+            ],
+            "input_type": "ANIMATED",
+            "limit_frame": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "limit_draw_scale": 1.0,
+            "use_solver_mass": true,
+            "follow_source_scale": false,
+            "scale_mass": false,
+            "mass": 1.0,
+            "use_solver_limits": true,
+            "limit_x": 45.0,
+            "limit_x_min": -45.0,
+            "limit_y": 45.0,
+            "limit_y_min": -45.0,
+            "limit_z": 45.0,
+            "limit_z_min": -45.0,
+            "use_solver_size": true,
+            "use_solver_start": true,
+            "start_frame": 0,
+            "radius_scale": 1.0,
+            "length_scale": 1.0
+          },
+          "private": {
+            "_schema": 6,
+            "_local_pose_stiffness": true
+          },
+          "unstored": []
+        },
+        "brd_retarget": {
+          "properties": {
+            "record_enabled": true,
+            "mode": "SOURCE",
+            "target": null,
+            "bone": "",
+            "maintain_offset": true,
+            "translation": false,
+            "rotation": true,
+            "offset": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "bound": false,
+            "expanded": false
+          },
+          "private": {},
+          "unstored": [
+            "translation"
+          ]
+        }
+      },
+      "animation": null,
+      "display": {
+        "empty_display_type": "PLAIN_AXES",
+        "empty_display_size": 1.0,
+        "show_in_front": false
+      },
+      "solver": "BRD_SOLVER",
+      "bone": "upper_arm.L",
+      "armature": "Tutorial_Armature",
+      "source": null,
+      "ids": {
+        "brd_shape": "CONVEX_HULL",
+        "brd_length": 0.38999997680003756,
+        "brd_radius": 0.054999999701976776,
+        "brd_bone": "upper_arm.L",
+        "brd_scale_reference": [
+          1.0,
+          0.9999999403953552,
+          1.0
+        ],
+        "brd_radius_end": 0.035099998116493225,
+        "brd_parent_bone": "spine",
+        "brd_assign_order": 3,
+        "brd_parent_anchor": [
+          0.12999999523162842,
+          0.30000007152557373,
+          0.0
+        ],
+        "brd_rest_relative": [
+          0.4999999701976776,
+          -0.4999999701976776,
+          -0.4999999701976776,
+          -0.4999999701976776
+        ]
+      }
+    },
+    {
+      "name": "BRD_MARKER|forearm.L",
+      "kind": "marker",
+      "type": "MESH",
+      "matrix": [
+        [
+          7.549789415861596e-08,
+          0.9999999403953552,
+          0.0,
+          0.5199999809265137
+        ],
+        [
+          -0.9999999403953552,
+          7.549789415861596e-08,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.7000000476837158
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rotation_mode": "XYZ",
+      "groups": {
+        "brd_marker": {
+          "properties": {
+            "enabled": true,
+            "pose_follow": 0.0,
+            "joint_stiffness": 0.0,
+            "joint_damping": 1.0,
+            "group": null,
+            "use_group_pose": true,
+            "shape_type": "CAPSULE",
+            "shape_length": 0.30399999022483826,
+            "shape_radius": 0.054999999701976776,
+            "shape_radius_end": 0.03420000150799751,
+            "shape_extents": [
+              0.06840003281831741,
+              0.44840002059936523,
+              0.06840000301599503
+            ],
+            "shape_offset": [
+              0.0,
+              0.1899999976158142,
+              0.0
+            ],
+            "shape_rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "smooth_angle": 1.0471975803375244,
+            "input_mesh": null,
+            "mesh_detail": "CONVEX",
+            "mesh_face_limit": 256,
+            "collide": true,
+            "overlap_group": 0,
+            "show_collision": true,
+            "collide_with_parent": false,
+            "friction": 0.699999988079071,
+            "thickness": 0.004000000189989805,
+            "restitution": 0.0,
+            "linear_damping": 0.25,
+            "angular_damping": 0.44999998807907104,
+            "wind_influence": 1.0,
+            "pose_space": "WORLD",
+            "pose_stiffness": 0.0,
+            "pose_damping": 1.0,
+            "chain_control": false,
+            "chain_self_collide": false,
+            "chain_stiffness_scale": 1.0,
+            "chain_damping_scale": 1.0,
+            "show_material": true,
+            "show_shape": false,
+            "show_limits": false,
+            "show_advanced": false,
+            "lock_x": false,
+            "lock_y": false,
+            "lock_z": false,
+            "limit_x_saved": [
+              -45.0,
+              45.0
+            ],
+            "limit_y_saved": [
+              -45.0,
+              45.0
+            ],
+            "limit_z_saved": [
+              -45.0,
+              45.0
+            ],
+            "input_type": "ANIMATED",
+            "limit_frame": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "limit_draw_scale": 1.0,
+            "use_solver_mass": true,
+            "follow_source_scale": false,
+            "scale_mass": false,
+            "mass": 1.0,
+            "use_solver_limits": true,
+            "limit_x": 45.0,
+            "limit_x_min": -45.0,
+            "limit_y": 45.0,
+            "limit_y_min": -45.0,
+            "limit_z": 45.0,
+            "limit_z_min": -45.0,
+            "use_solver_size": true,
+            "use_solver_start": true,
+            "start_frame": 0,
+            "radius_scale": 1.0,
+            "length_scale": 1.0
+          },
+          "private": {
+            "_schema": 6,
+            "_local_pose_stiffness": true
+          },
+          "unstored": []
+        },
+        "brd_retarget": {
+          "properties": {
+            "record_enabled": true,
+            "mode": "SOURCE",
+            "target": null,
+            "bone": "",
+            "maintain_offset": true,
+            "translation": false,
+            "rotation": true,
+            "offset": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "bound": false,
+            "expanded": false
+          },
+          "private": {},
+          "unstored": [
+            "translation"
+          ]
+        }
+      },
+      "animation": null,
+      "display": {
+        "empty_display_type": "PLAIN_AXES",
+        "empty_display_size": 1.0,
+        "show_in_front": false
+      },
+      "solver": "BRD_SOLVER",
+      "bone": "forearm.L",
+      "armature": "Tutorial_Armature",
+      "source": null,
+      "ids": {
+        "brd_shape": "CONVEX_HULL",
+        "brd_length": 0.3800000007529008,
+        "brd_radius": 0.054999999701976776,
+        "brd_bone": "forearm.L",
+        "brd_scale_reference": [
+          1.0,
+          0.9999999403953552,
+          1.0
+        ],
+        "brd_radius_end": 0.03420000150799751,
+        "brd_parent_bone": "upper_arm.L",
+        "brd_assign_order": 4,
+        "brd_parent_anchor": [
+          -9.314591695617496e-17,
+          0.38999995589256287,
+          0.0
+        ],
+        "brd_rest_relative": [
+          0.9999999403953552,
+          0.0,
+          2.1855694143368964e-08,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "BRD_MARKER|upper_arm.R",
+      "kind": "marker",
+      "type": "MESH",
+      "matrix": [
+        [
+          7.549789415861596e-08,
+          -0.9999999403953552,
+          3.3001182895339015e-15,
+          -0.12999999523162842
+        ],
+        [
+          0.9999999403953552,
+          7.549789415861596e-08,
+          4.371139183945161e-08,
+          0.0
+        ],
+        [
+          -4.371138828673793e-08,
+          0.0,
+          1.0,
+          1.7000000476837158
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rotation_mode": "XYZ",
+      "groups": {
+        "brd_marker": {
+          "properties": {
+            "enabled": true,
+            "pose_follow": 0.0,
+            "joint_stiffness": 0.0,
+            "joint_damping": 1.0,
+            "group": null,
+            "use_group_pose": true,
+            "shape_type": "CAPSULE",
+            "shape_length": 0.31199997663497925,
+            "shape_radius": 0.054999999701976776,
+            "shape_radius_end": 0.035099998116493225,
+            "shape_extents": [
+              0.07020002603530884,
+              0.4601999521255493,
+              0.07019999623298645
+            ],
+            "shape_offset": [
+              0.0,
+              0.19499999284744263,
+              0.0
+            ],
+            "shape_rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "smooth_angle": 1.0471975803375244,
+            "input_mesh": null,
+            "mesh_detail": "CONVEX",
+            "mesh_face_limit": 256,
+            "collide": true,
+            "overlap_group": 0,
+            "show_collision": true,
+            "collide_with_parent": false,
+            "friction": 0.699999988079071,
+            "thickness": 0.004000000189989805,
+            "restitution": 0.0,
+            "linear_damping": 0.25,
+            "angular_damping": 0.44999998807907104,
+            "wind_influence": 1.0,
+            "pose_space": "WORLD",
+            "pose_stiffness": 0.0,
+            "pose_damping": 1.0,
+            "chain_control": false,
+            "chain_self_collide": false,
+            "chain_stiffness_scale": 1.0,
+            "chain_damping_scale": 1.0,
+            "show_material": true,
+            "show_shape": false,
+            "show_limits": false,
+            "show_advanced": false,
+            "lock_x": false,
+            "lock_y": false,
+            "lock_z": false,
+            "limit_x_saved": [
+              -45.0,
+              45.0
+            ],
+            "limit_y_saved": [
+              -45.0,
+              45.0
+            ],
+            "limit_z_saved": [
+              -45.0,
+              45.0
+            ],
+            "input_type": "ANIMATED",
+            "limit_frame": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "limit_draw_scale": 1.0,
+            "use_solver_mass": true,
+            "follow_source_scale": false,
+            "scale_mass": false,
+            "mass": 1.0,
+            "use_solver_limits": true,
+            "limit_x": 45.0,
+            "limit_x_min": -45.0,
+            "limit_y": 45.0,
+            "limit_y_min": -45.0,
+            "limit_z": 45.0,
+            "limit_z_min": -45.0,
+            "use_solver_size": true,
+            "use_solver_start": true,
+            "start_frame": 0,
+            "radius_scale": 1.0,
+            "length_scale": 1.0
+          },
+          "private": {
+            "_schema": 6,
+            "_local_pose_stiffness": true
+          },
+          "unstored": []
+        },
+        "brd_retarget": {
+          "properties": {
+            "record_enabled": true,
+            "mode": "SOURCE",
+            "target": null,
+            "bone": "",
+            "maintain_offset": true,
+            "translation": false,
+            "rotation": true,
+            "offset": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "bound": false,
+            "expanded": false
+          },
+          "private": {},
+          "unstored": [
+            "translation"
+          ]
+        }
+      },
+      "animation": null,
+      "display": {
+        "empty_display_type": "PLAIN_AXES",
+        "empty_display_size": 1.0,
+        "show_in_front": false
+      },
+      "solver": "BRD_SOLVER",
+      "bone": "upper_arm.R",
+      "armature": "Tutorial_Armature",
+      "source": null,
+      "ids": {
+        "brd_shape": "CONVEX_HULL",
+        "brd_length": 0.38999997680003756,
+        "brd_radius": 0.054999999701976776,
+        "brd_bone": "upper_arm.R",
+        "brd_scale_reference": [
+          1.0,
+          0.9999999403953552,
+          1.0
+        ],
+        "brd_radius_end": 0.035099998116493225,
+        "brd_parent_bone": "spine",
+        "brd_assign_order": 5,
+        "brd_parent_anchor": [
+          -0.12999999523162842,
+          0.30000007152557373,
+          0.0
+        ],
+        "brd_rest_relative": [
+          0.4999999701976776,
+          -0.4999999701976776,
+          0.4999999701976776,
+          0.4999999701976776
+        ]
+      }
+    },
+    {
+      "name": "BRD_MARKER|forearm.R",
+      "kind": "marker",
+      "type": "MESH",
+      "matrix": [
+        [
+          7.549789415861596e-08,
+          -0.9999999403953552,
+          0.0,
+          -0.5199999809265137
+        ],
+        [
+          0.9999999403953552,
+          7.549789415861596e-08,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.7000000476837158
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rotation_mode": "XYZ",
+      "groups": {
+        "brd_marker": {
+          "properties": {
+            "enabled": true,
+            "pose_follow": 0.0,
+            "joint_stiffness": 0.0,
+            "joint_damping": 1.0,
+            "group": null,
+            "use_group_pose": true,
+            "shape_type": "CAPSULE",
+            "shape_length": 0.30399999022483826,
+            "shape_radius": 0.054999999701976776,
+            "shape_radius_end": 0.03420000150799751,
+            "shape_extents": [
+              0.06840003281831741,
+              0.44840002059936523,
+              0.06840000301599503
+            ],
+            "shape_offset": [
+              0.0,
+              0.1899999976158142,
+              0.0
+            ],
+            "shape_rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "smooth_angle": 1.0471975803375244,
+            "input_mesh": null,
+            "mesh_detail": "CONVEX",
+            "mesh_face_limit": 256,
+            "collide": true,
+            "overlap_group": 0,
+            "show_collision": true,
+            "collide_with_parent": false,
+            "friction": 0.699999988079071,
+            "thickness": 0.004000000189989805,
+            "restitution": 0.0,
+            "linear_damping": 0.25,
+            "angular_damping": 0.44999998807907104,
+            "wind_influence": 1.0,
+            "pose_space": "WORLD",
+            "pose_stiffness": 0.0,
+            "pose_damping": 1.0,
+            "chain_control": false,
+            "chain_self_collide": false,
+            "chain_stiffness_scale": 1.0,
+            "chain_damping_scale": 1.0,
+            "show_material": true,
+            "show_shape": false,
+            "show_limits": false,
+            "show_advanced": false,
+            "lock_x": false,
+            "lock_y": false,
+            "lock_z": false,
+            "limit_x_saved": [
+              -45.0,
+              45.0
+            ],
+            "limit_y_saved": [
+              -45.0,
+              45.0
+            ],
+            "limit_z_saved": [
+              -45.0,
+              45.0
+            ],
+            "input_type": "ANIMATED",
+            "limit_frame": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "limit_draw_scale": 1.0,
+            "use_solver_mass": true,
+            "follow_source_scale": false,
+            "scale_mass": false,
+            "mass": 1.0,
+            "use_solver_limits": true,
+            "limit_x": 45.0,
+            "limit_x_min": -45.0,
+            "limit_y": 45.0,
+            "limit_y_min": -45.0,
+            "limit_z": 45.0,
+            "limit_z_min": -45.0,
+            "use_solver_size": true,
+            "use_solver_start": true,
+            "start_frame": 0,
+            "radius_scale": 1.0,
+            "length_scale": 1.0
+          },
+          "private": {
+            "_schema": 6,
+            "_local_pose_stiffness": true
+          },
+          "unstored": []
+        },
+        "brd_retarget": {
+          "properties": {
+            "record_enabled": true,
+            "mode": "SOURCE",
+            "target": null,
+            "bone": "",
+            "maintain_offset": true,
+            "translation": false,
+            "rotation": true,
+            "offset": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "bound": false,
+            "expanded": false
+          },
+          "private": {},
+          "unstored": [
+            "translation"
+          ]
+        }
+      },
+      "animation": null,
+      "display": {
+        "empty_display_type": "PLAIN_AXES",
+        "empty_display_size": 1.0,
+        "show_in_front": false
+      },
+      "solver": "BRD_SOLVER",
+      "bone": "forearm.R",
+      "armature": "Tutorial_Armature",
+      "source": null,
+      "ids": {
+        "brd_shape": "CONVEX_HULL",
+        "brd_length": 0.3800000007529008,
+        "brd_radius": 0.054999999701976776,
+        "brd_bone": "forearm.R",
+        "brd_scale_reference": [
+          1.0,
+          0.9999999403953552,
+          1.0
+        ],
+        "brd_radius_end": 0.03420000150799751,
+        "brd_parent_bone": "upper_arm.R",
+        "brd_assign_order": 6,
+        "brd_parent_anchor": [
+          9.314591695617496e-17,
+          0.38999995589256287,
+          0.0
+        ],
+        "brd_rest_relative": [
+          0.9999999403953552,
+          0.0,
+          -2.1855694143368964e-08,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "BRD_MARKER|thigh.L",
+      "kind": "marker",
+      "type": "MESH",
+      "matrix": [
+        [
+          1.0,
+          -6.600235732034856e-15,
+          -8.74227694680485e-08,
+          0.14000000059604645
+        ],
+        [
+          8.742277657347586e-08,
+          7.549789415861596e-08,
+          0.9999999403953552,
+          0.0
+        ],
+        [
+          0.0,
+          -0.9999999403953552,
+          7.549789415861596e-08,
+          1.149999976158142
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rotation_mode": "XYZ",
+      "groups": {
+        "brd_marker": {
+          "properties": {
+            "enabled": true,
+            "pose_follow": 0.0,
+            "joint_stiffness": 0.0,
+            "joint_damping": 1.0,
+            "group": null,
+            "use_group_pose": true,
+            "shape_type": "CAPSULE",
+            "shape_length": 0.4000000059604645,
+            "shape_radius": 0.054999999701976776,
+            "shape_radius_end": 0.05400000140070915,
+            "shape_extents": [
+              0.10800004005432129,
+              0.6080000400543213,
+              0.1080000028014183
+            ],
+            "shape_offset": [
+              0.0,
+              0.25,
+              0.0
+            ],
+            "shape_rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "smooth_angle": 1.0471975803375244,
+            "input_mesh": null,
+            "mesh_detail": "CONVEX",
+            "mesh_face_limit": 256,
+            "collide": true,
+            "overlap_group": 0,
+            "show_collision": true,
+            "collide_with_parent": false,
+            "friction": 0.699999988079071,
+            "thickness": 0.004000000189989805,
+            "restitution": 0.0,
+            "linear_damping": 0.25,
+            "angular_damping": 0.44999998807907104,
+            "wind_influence": 1.0,
+            "pose_space": "WORLD",
+            "pose_stiffness": 0.0,
+            "pose_damping": 1.0,
+            "chain_control": false,
+            "chain_self_collide": false,
+            "chain_stiffness_scale": 1.0,
+            "chain_damping_scale": 1.0,
+            "show_material": true,
+            "show_shape": false,
+            "show_limits": false,
+            "show_advanced": false,
+            "lock_x": false,
+            "lock_y": false,
+            "lock_z": false,
+            "limit_x_saved": [
+              -45.0,
+              45.0
+            ],
+            "limit_y_saved": [
+              -45.0,
+              45.0
+            ],
+            "limit_z_saved": [
+              -45.0,
+              45.0
+            ],
+            "input_type": "ANIMATED",
+            "limit_frame": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "limit_draw_scale": 1.0,
+            "use_solver_mass": true,
+            "follow_source_scale": false,
+            "scale_mass": false,
+            "mass": 1.0,
+            "use_solver_limits": true,
+            "limit_x": 45.0,
+            "limit_x_min": -45.0,
+            "limit_y": 45.0,
+            "limit_y_min": -45.0,
+            "limit_z": 45.0,
+            "limit_z_min": -45.0,
+            "use_solver_size": true,
+            "use_solver_start": true,
+            "start_frame": 0,
+            "radius_scale": 1.0,
+            "length_scale": 1.0
+          },
+          "private": {
+            "_schema": 6,
+            "_local_pose_stiffness": true
+          },
+          "unstored": []
+        },
+        "brd_retarget": {
+          "properties": {
+            "record_enabled": true,
+            "mode": "SOURCE",
+            "target": null,
+            "bone": "",
+            "maintain_offset": true,
+            "translation": false,
+            "rotation": true,
+            "offset": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "bound": false,
+            "expanded": false
+          },
+          "private": {},
+          "unstored": [
+            "translation"
+          ]
+        }
+      },
+      "animation": null,
+      "display": {
+        "empty_display_type": "PLAIN_AXES",
+        "empty_display_size": 1.0,
+        "show_in_front": false
+      },
+      "solver": "BRD_SOLVER",
+      "bone": "thigh.L",
+      "armature": "Tutorial_Armature",
+      "source": null,
+      "ids": {
+        "brd_shape": "CONVEX_HULL",
+        "brd_length": 0.5,
+        "brd_radius": 0.054999999701976776,
+        "brd_bone": "thigh.L",
+        "brd_scale_reference": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "brd_radius_end": 0.05400000140070915,
+        "brd_parent_bone": "pelvis",
+        "brd_assign_order": 7,
+        "brd_parent_anchor": [
+          0.14000000059604645,
+          0.0,
+          0.0
+        ],
+        "brd_rest_relative": [
+          0.0,
+          -0.9999999403953552,
+          0.0,
+          4.371138828673793e-08
+        ]
+      }
+    },
+    {
+      "name": "BRD_MARKER|shin.L",
+      "kind": "marker",
+      "type": "MESH",
+      "matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.14000000059604645
+        ],
+        [
+          0.0,
+          7.549789415861596e-08,
+          0.9999999403953552,
+          0.0
+        ],
+        [
+          0.0,
+          -0.9999999403953552,
+          7.549789415861596e-08,
+          0.6499999761581421
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rotation_mode": "XYZ",
+      "groups": {
+        "brd_marker": {
+          "properties": {
+            "enabled": true,
+            "pose_follow": 0.0,
+            "joint_stiffness": 0.0,
+            "joint_damping": 1.0,
+            "group": null,
+            "use_group_pose": true,
+            "shape_type": "CAPSULE",
+            "shape_length": 0.42399996519088745,
+            "shape_radius": 0.054999999701976776,
+            "shape_radius_end": 0.04769999906420708,
+            "shape_extents": [
+              0.09540003538131714,
+              0.6253999471664429,
+              0.09539999812841415
+            ],
+            "shape_offset": [
+              0.0,
+              0.26499998569488525,
+              0.0
+            ],
+            "shape_rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "smooth_angle": 1.0471975803375244,
+            "input_mesh": null,
+            "mesh_detail": "CONVEX",
+            "mesh_face_limit": 256,
+            "collide": true,
+            "overlap_group": 0,
+            "show_collision": true,
+            "collide_with_parent": false,
+            "friction": 0.699999988079071,
+            "thickness": 0.004000000189989805,
+            "restitution": 0.0,
+            "linear_damping": 0.25,
+            "angular_damping": 0.44999998807907104,
+            "wind_influence": 1.0,
+            "pose_space": "WORLD",
+            "pose_stiffness": 0.0,
+            "pose_damping": 1.0,
+            "chain_control": false,
+            "chain_self_collide": false,
+            "chain_stiffness_scale": 1.0,
+            "chain_damping_scale": 1.0,
+            "show_material": true,
+            "show_shape": false,
+            "show_limits": false,
+            "show_advanced": false,
+            "lock_x": false,
+            "lock_y": false,
+            "lock_z": false,
+            "limit_x_saved": [
+              -45.0,
+              45.0
+            ],
+            "limit_y_saved": [
+              -45.0,
+              45.0
+            ],
+            "limit_z_saved": [
+              -45.0,
+              45.0
+            ],
+            "input_type": "ANIMATED",
+            "limit_frame": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "limit_draw_scale": 1.0,
+            "use_solver_mass": true,
+            "follow_source_scale": false,
+            "scale_mass": false,
+            "mass": 1.0,
+            "use_solver_limits": true,
+            "limit_x": 45.0,
+            "limit_x_min": -45.0,
+            "limit_y": 45.0,
+            "limit_y_min": -45.0,
+            "limit_z": 45.0,
+            "limit_z_min": -45.0,
+            "use_solver_size": true,
+            "use_solver_start": true,
+            "start_frame": 0,
+            "radius_scale": 1.0,
+            "length_scale": 1.0
+          },
+          "private": {
+            "_schema": 6,
+            "_local_pose_stiffness": true
+          },
+          "unstored": []
+        },
+        "brd_retarget": {
+          "properties": {
+            "record_enabled": true,
+            "mode": "SOURCE",
+            "target": null,
+            "bone": "",
+            "maintain_offset": true,
+            "translation": false,
+            "rotation": true,
+            "offset": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "bound": false,
+            "expanded": false
+          },
+          "private": {},
+          "unstored": [
+            "translation"
+          ]
+        }
+      },
+      "animation": null,
+      "display": {
+        "empty_display_type": "PLAIN_AXES",
+        "empty_display_size": 1.0,
+        "show_in_front": false
+      },
+      "solver": "BRD_SOLVER",
+      "bone": "shin.L",
+      "armature": "Tutorial_Armature",
+      "source": null,
+      "ids": {
+        "brd_shape": "CONVEX_HULL",
+        "brd_length": 0.5299999733241092,
+        "brd_radius": 0.054999999701976776,
+        "brd_bone": "shin.L",
+        "brd_scale_reference": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "brd_radius_end": 0.04769999906420708,
+        "brd_parent_bone": "thigh.L",
+        "brd_assign_order": 8,
+        "brd_parent_anchor": [
+          0.0,
+          0.4999999701976776,
+          0.0
+        ],
+        "brd_rest_relative": [
+          0.9999999403953552,
+          0.0,
+          4.371138828673793e-08,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "BRD_MARKER|thigh.R",
+      "kind": "marker",
+      "type": "MESH",
+      "matrix": [
+        [
+          1.0,
+          -6.600235732034856e-15,
+          -8.74227694680485e-08,
+          -0.14000000059604645
+        ],
+        [
+          8.742277657347586e-08,
+          7.549789415861596e-08,
+          0.9999999403953552,
+          0.0
+        ],
+        [
+          0.0,
+          -0.9999999403953552,
+          7.549789415861596e-08,
+          1.149999976158142
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rotation_mode": "XYZ",
+      "groups": {
+        "brd_marker": {
+          "properties": {
+            "enabled": true,
+            "pose_follow": 0.0,
+            "joint_stiffness": 0.0,
+            "joint_damping": 1.0,
+            "group": null,
+            "use_group_pose": true,
+            "shape_type": "CAPSULE",
+            "shape_length": 0.4000000059604645,
+            "shape_radius": 0.054999999701976776,
+            "shape_radius_end": 0.05400000140070915,
+            "shape_extents": [
+              0.10800004005432129,
+              0.6080000400543213,
+              0.1080000028014183
+            ],
+            "shape_offset": [
+              0.0,
+              0.25,
+              0.0
+            ],
+            "shape_rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "smooth_angle": 1.0471975803375244,
+            "input_mesh": null,
+            "mesh_detail": "CONVEX",
+            "mesh_face_limit": 256,
+            "collide": true,
+            "overlap_group": 0,
+            "show_collision": true,
+            "collide_with_parent": false,
+            "friction": 0.699999988079071,
+            "thickness": 0.004000000189989805,
+            "restitution": 0.0,
+            "linear_damping": 0.25,
+            "angular_damping": 0.44999998807907104,
+            "wind_influence": 1.0,
+            "pose_space": "WORLD",
+            "pose_stiffness": 0.0,
+            "pose_damping": 1.0,
+            "chain_control": false,
+            "chain_self_collide": false,
+            "chain_stiffness_scale": 1.0,
+            "chain_damping_scale": 1.0,
+            "show_material": true,
+            "show_shape": false,
+            "show_limits": false,
+            "show_advanced": false,
+            "lock_x": false,
+            "lock_y": false,
+            "lock_z": false,
+            "limit_x_saved": [
+              -45.0,
+              45.0
+            ],
+            "limit_y_saved": [
+              -45.0,
+              45.0
+            ],
+            "limit_z_saved": [
+              -45.0,
+              45.0
+            ],
+            "input_type": "ANIMATED",
+            "limit_frame": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "limit_draw_scale": 1.0,
+            "use_solver_mass": true,
+            "follow_source_scale": false,
+            "scale_mass": false,
+            "mass": 1.0,
+            "use_solver_limits": true,
+            "limit_x": 45.0,
+            "limit_x_min": -45.0,
+            "limit_y": 45.0,
+            "limit_y_min": -45.0,
+            "limit_z": 45.0,
+            "limit_z_min": -45.0,
+            "use_solver_size": true,
+            "use_solver_start": true,
+            "start_frame": 0,
+            "radius_scale": 1.0,
+            "length_scale": 1.0
+          },
+          "private": {
+            "_schema": 6,
+            "_local_pose_stiffness": true
+          },
+          "unstored": []
+        },
+        "brd_retarget": {
+          "properties": {
+            "record_enabled": true,
+            "mode": "SOURCE",
+            "target": null,
+            "bone": "",
+            "maintain_offset": true,
+            "translation": false,
+            "rotation": true,
+            "offset": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "bound": false,
+            "expanded": false
+          },
+          "private": {},
+          "unstored": [
+            "translation"
+          ]
+        }
+      },
+      "animation": null,
+      "display": {
+        "empty_display_type": "PLAIN_AXES",
+        "empty_display_size": 1.0,
+        "show_in_front": false
+      },
+      "solver": "BRD_SOLVER",
+      "bone": "thigh.R",
+      "armature": "Tutorial_Armature",
+      "source": null,
+      "ids": {
+        "brd_shape": "CONVEX_HULL",
+        "brd_length": 0.5,
+        "brd_radius": 0.054999999701976776,
+        "brd_bone": "thigh.R",
+        "brd_scale_reference": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "brd_radius_end": 0.05400000140070915,
+        "brd_parent_bone": "pelvis",
+        "brd_assign_order": 9,
+        "brd_parent_anchor": [
+          -0.14000000059604645,
+          0.0,
+          0.0
+        ],
+        "brd_rest_relative": [
+          0.0,
+          -0.9999999403953552,
+          0.0,
+          4.371138828673793e-08
+        ]
+      }
+    },
+    {
+      "name": "BRD_MARKER|shin.R",
+      "kind": "marker",
+      "type": "MESH",
+      "matrix": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.14000000059604645
+        ],
+        [
+          0.0,
+          7.549789415861596e-08,
+          0.9999999403953552,
+          0.0
+        ],
+        [
+          0.0,
+          -0.9999999403953552,
+          7.549789415861596e-08,
+          0.6499999761581421
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rotation_mode": "XYZ",
+      "groups": {
+        "brd_marker": {
+          "properties": {
+            "enabled": true,
+            "pose_follow": 0.0,
+            "joint_stiffness": 0.0,
+            "joint_damping": 1.0,
+            "group": null,
+            "use_group_pose": true,
+            "shape_type": "CAPSULE",
+            "shape_length": 0.42399996519088745,
+            "shape_radius": 0.054999999701976776,
+            "shape_radius_end": 0.04769999906420708,
+            "shape_extents": [
+              0.09540003538131714,
+              0.6253999471664429,
+              0.09539999812841415
+            ],
+            "shape_offset": [
+              0.0,
+              0.26499998569488525,
+              0.0
+            ],
+            "shape_rotation": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "smooth_angle": 1.0471975803375244,
+            "input_mesh": null,
+            "mesh_detail": "CONVEX",
+            "mesh_face_limit": 256,
+            "collide": true,
+            "overlap_group": 0,
+            "show_collision": true,
+            "collide_with_parent": false,
+            "friction": 0.699999988079071,
+            "thickness": 0.004000000189989805,
+            "restitution": 0.0,
+            "linear_damping": 0.25,
+            "angular_damping": 0.44999998807907104,
+            "wind_influence": 1.0,
+            "pose_space": "WORLD",
+            "pose_stiffness": 0.0,
+            "pose_damping": 1.0,
+            "chain_control": false,
+            "chain_self_collide": false,
+            "chain_stiffness_scale": 1.0,
+            "chain_damping_scale": 1.0,
+            "show_material": true,
+            "show_shape": false,
+            "show_limits": false,
+            "show_advanced": false,
+            "lock_x": false,
+            "lock_y": false,
+            "lock_z": false,
+            "limit_x_saved": [
+              -45.0,
+              45.0
+            ],
+            "limit_y_saved": [
+              -45.0,
+              45.0
+            ],
+            "limit_z_saved": [
+              -45.0,
+              45.0
+            ],
+            "input_type": "ANIMATED",
+            "limit_frame": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "limit_draw_scale": 1.0,
+            "use_solver_mass": true,
+            "follow_source_scale": false,
+            "scale_mass": false,
+            "mass": 1.0,
+            "use_solver_limits": true,
+            "limit_x": 45.0,
+            "limit_x_min": -45.0,
+            "limit_y": 45.0,
+            "limit_y_min": -45.0,
+            "limit_z": 45.0,
+            "limit_z_min": -45.0,
+            "use_solver_size": true,
+            "use_solver_start": true,
+            "start_frame": 0,
+            "radius_scale": 1.0,
+            "length_scale": 1.0
+          },
+          "private": {
+            "_schema": 6,
+            "_local_pose_stiffness": true
+          },
+          "unstored": []
+        },
+        "brd_retarget": {
+          "properties": {
+            "record_enabled": true,
+            "mode": "SOURCE",
+            "target": null,
+            "bone": "",
+            "maintain_offset": true,
+            "translation": false,
+            "rotation": true,
+            "offset": [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "bound": false,
+            "expanded": false
+          },
+          "private": {},
+          "unstored": [
+            "translation"
+          ]
+        }
+      },
+      "animation": null,
+      "display": {
+        "empty_display_type": "PLAIN_AXES",
+        "empty_display_size": 1.0,
+        "show_in_front": false
+      },
+      "solver": "BRD_SOLVER",
+      "bone": "shin.R",
+      "armature": "Tutorial_Armature",
+      "source": null,
+      "ids": {
+        "brd_shape": "CONVEX_HULL",
+        "brd_length": 0.5299999733241092,
+        "brd_radius": 0.054999999701976776,
+        "brd_bone": "shin.R",
+        "brd_scale_reference": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "brd_radius_end": 0.04769999906420708,
+        "brd_parent_bone": "thigh.R",
+        "brd_assign_order": 10,
+        "brd_parent_anchor": [
+          0.0,
+          0.4999999701976776,
+          0.0
+        ],
+        "brd_rest_relative": [
+          0.9999999403953552,
+          0.0,
+          4.371138828673793e-08,
+          0.0
+        ]
+      }
+    }
+  ],
+  "assets": {}
+}
