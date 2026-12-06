@@ -1,6 +1,6 @@
-BurnRagdoll bilingual static guide — 0.9.4.51
+BurnRagdoll bilingual static guide — 0.9.4-54
 
-LOCAL: Open index.html for English or zh.html for Chinese. Both work without a server, Node, Python or network access. The Chinese Word handbook is a separate download. The legacy 开始阅读.html entry remains for links inside that Word file.
+LOCAL: Open index.html for English or zh.html for Chinese. Both work without a server, Node, Python or network access. The archived Chinese 0.9.4.51 Word handbook is a separate download. The legacy 开始阅读.html entry remains for links inside that Word file.
 
 WEBSITE: Copy all files in this folder into the desired static document directory. index.html is the English homepage; zh.html is the Chinese page. Keep media/, media/en/, examples/, and the Word file at their current relative locations. No build step or backend is required. Relative URLs also support a subdirectory such as /manual/; no hostname is hardcoded. Configure the host to serve HTML, PNG, GIF, JSON and file downloads. A .blend is meant to be downloaded and opened with Blender. Ensure the host permits its file size and the .docx file type.
 
